@@ -15,7 +15,8 @@ projection_sorted_subpopulation.ipynb shows the alignment of the sequenced sorte
 subpopulations to the dataset shown in Figure 4.
 
 transcription_factor_activity_analysis.ipynb contains the visualization
-of the TFA carried using SCENIC.
+of the TFA carried using SCENIC. Find the values of the TFA output from SCENIC in
+the following figshare link: https://figshare.com/s/509a28688b5dafb6d4c1.
 
 Figure 4g
 This folder contains the pseudotime analysis R script.
