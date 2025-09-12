@@ -1,5 +1,5 @@
 # Nature-Paper-Code
-Code for the Manuscript "Harnessing liver CD8 T cell progeny to control chronic Hepatitis B Virus infection" by Vincent Steinbacher,
+Code for the Manuscript "Harnessing liver CD8 T cell progeny to control chronic Hepatitis B Virus infection" by
 Vincent Steinbacher, Annika Schneider, Carlos Ramirez, Katrin Manske, Sainitin Donakonda, Ariane Eceiza, Anna Fürst, Mirta Jimenez, Artun Bülbül, Kathrin Heim, Immanuel Andrä, Shirin Nkongolo, Markus Muckenhuber, Christine Wurmser, Philippa Meiser, Anna Kosinska, Yiqi Huang, Karsten Rippe, Georg Gasteiger, Andreas Pichlmair, Stefan Lienenklaus, Adam Gehring, Patrick Bertolino, Robert Thimme, Mathias Heikenwälder, Andre Boonstra, Harry Janssen, Axel Kallies, Dietmar Zehn, Annette Oxenius, Ulrich Kalinke, Veit R. Buchholz, Jan Böttcher, Ulrike Protzer, Maike Hofmann, Carl Herrmann, Percy Knolle, Dirk Wohlleber
 
 This repository contains various R scripts used to perform single-cell RNA-seq datasets 
