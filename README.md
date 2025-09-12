@@ -8,8 +8,14 @@ This repository contains various R scripts used to perform single-cell RNA-seq d
 
 scRNA Sequencing Analysis
 
+profiling_subpopulations.R contains the characterization and clusters definition
+shown in the Figure 2.
+
+projection_sorted_subpopulation.ipynb shows the alignment of the sequenced sorted C2
+subpopulations to the dataset shown in Figure 4.
+
 Figure 4g
-This folder contains the pseudotime analysis R script
+This folder contains the pseudotime analysis R script.
 
 Figure4k
 This folder contains the featureplot R script.
@@ -40,6 +46,6 @@ This folder contains an R Script for generating the plots in Figure1l and supple
 
 Datasets used in this study are deposited on the Gene Expression Omnibus (GEO). https://www.ncbi.nlm.nih.gov/geo/ 
 Human HBV scRNA Sequencing Dataset: Accession ID: GSE216314
-Mouse CD45.1 Cor93 CD8 T cells Dataset: GSE303023 and 
+Mouse CD45.1 Cor93 CD8 T cells Dataset: GSE303023 
 
 
