@@ -34,3 +34,9 @@ Flow Cytometry tSNEs
 TSNE Figure 1
 This folder contains an R Script for generating the plots in Figure1l and supplementary figure 1l.
 
+
+Datasets used in this study are deposited with GEO. 
+Human HBV scRNA Sequencing Dataset: Accession ID: GSE216314
+Mouse CD45.1 Cor93 CD8 T cells Dataset: GSE303023 and 
+
+
